@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Memory Allocation Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Memory Allocation Visualizer</h1>
+
+<div class="container">
+
+    <label>Memory Blocks (comma separated)</label>
+    <input type="text" id="blocks" placeholder="100,500,200,300,600">
+
+    <label>Processes (comma separated)</label>
+    <input type="text" id="processes" placeholder="212,417,112">
+
+    <label>Select Algorithm</label>
+    <select id="algo">
+        <option value="first">First Fit</option>
+        <option value="best">Best Fit</option>
+        <option value="worst">Worst Fit</option>
+    </select>
+
+    <button onclick="allocate()">Allocate Memory</button>
+
+</div>
+
+<h2>Output</h2>
+<div id="output"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
